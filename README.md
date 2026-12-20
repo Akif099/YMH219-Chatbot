@@ -4,7 +4,7 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi.
 Yerel olarak çalışan bir büyük dil modeline (**Ollama**) bağlanıp kullanıcıyla sohbet eden bir **Windows Forms** uygulamasıdır.
 Konuşma geçmişi tutulduğu için bot önceki mesajların bağlamını korur.
 
-**Öğrenci:** AD SOYAD — Öğrenci No: XXXXXXXXX
+**Öğrenci:** Ahmet Akif Yılmaz — Öğrenci No: 250542011
 
 ## Model tercihi
 
@@ -66,9 +66,9 @@ YMH219Chatbot/
 
 ![Hata mesajı](screenshots/hata-mesaji.png)
 
-**Normal sohbet:**
+**Uygulamanın açılış ekranı (model seçimi, sistem talimatı, geçmiş butonları):**
 
-![Sohbet](screenshots/sohbet.png)
+![Ana ekran](screenshots/ana-ekran.png)
 
 ## Bilinen sınırlamalar / geliştirme notları
 
