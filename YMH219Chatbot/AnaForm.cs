@@ -27,6 +27,7 @@ public class AnaForm : Form
     {
         ArayuzuOlustur();
         Load += async (_, _) => await ModelleriYukleAsync();
+        Shown += (_, _) => txtMesaj.Focus();
         FormClosed += (_, _) => _servis.Dispose();
     }
 
